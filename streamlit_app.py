@@ -370,7 +370,7 @@ def _load_tabular_data(source: io.BytesIO, filename: str) -> pd.DataFrame:
 
 def display_chat():
  for msg in st.session_state.messages:
-  avatar = "AI" if msg["role"] == "assistant" else "VO"
+  avatar = "🤖" if msg["role"] == "assistant" else "👤"
   try:
    chat_ctx = st.chat_message(msg["role"], avatar=avatar)
   except Exception:

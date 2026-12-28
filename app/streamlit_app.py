@@ -250,7 +250,7 @@ def _load_tabular_data(source: io.BytesIO, filename: str) -> pd.DataFrame:
 
 def display_chat():
     for msg in st.session_state.messages:
-        avatar = CHATBOT_ICON if msg["role"] == "assistant" and CHATBOT_ICON else ""
+        avatar = CHATBOT_ICON if msg["role"] == "assistant" and CHATBOT_ICON else None
         with st.chat_message(msg["role"], avatar=avatar):
             content = msg.get("content")
             if msg.get("content_type", "text") == "text":
